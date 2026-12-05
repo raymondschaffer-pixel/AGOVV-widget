@@ -1,6 +1,6 @@
 # Mededelingen
 
-- Schitterende uitslag naar onthaal vol spektakel en vuurwerk. 3 Punten mee naar huis en alles nog in eigen hand !
+- Schitterende uitslag na onthaal vol spektakel en vuurwerk. 3 Punten mee naar huis en alles nog in eigen hand !
 - Maandagavond 7 december 19.00 uit (Zeewolde).
 - Wedstrijd tegen Horst zaterdag 12 december 11.15
 - Hulpvraag ! : Wie wil er meedenken met organisatie etc toernooi Hamburg en andere activiteiten?
